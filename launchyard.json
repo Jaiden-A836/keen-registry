@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Keen Registry",
+    "slug": "keen-registry",
+    "genre": "workflow",
+    "seed": 369461485,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "task_tracker",
+        "name": "Task Tracker",
+        "desc": "Prioritized actionable items"
+      },
+      "query": {
+        "slot": "query",
+        "id": "tag_filter",
+        "name": "Tag Filter",
+        "desc": "Filter records by tag"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "markdown_store",
+        "name": "Markdown Ledger",
+        "desc": "Plain-text Markdown table file",
+        "extra": {
+          "file": "items.md"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "paper_warm",
+        "name": "Paper Warm",
+        "desc": "Amber on warm paper",
+        "extra": {
+          "accent": "#B45309",
+          "bg": "#FFFBEB",
+          "danger": "#B91C1C",
+          "text": "#3B2F1E"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 7,
+      "list_limit": 65,
+      "tag_max": 18,
+      "title_max": 68,
+      "tone_shift": -3
+    },
+    "description": "Keen Registry is a workflow helper built in Rust that keeps a list of Task Tracker in a Markdown Ledger file and finds them with Tag Filter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "e8abf6091fe9d78f3be463373d83160f837137d8c6d9e4cdbb0eccbfcf62416f",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
